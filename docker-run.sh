@@ -14,7 +14,7 @@
 
 set -e
 
-IMAGE=cuaesd/aesd-autotest:24-assignment4-buildroot
+IMAGE=cuaesd/aesd-autotest:24-assignment5-buildroot
 
 cd "$(dirname "$0")"
 repo_dir="$(pwd -P)"
